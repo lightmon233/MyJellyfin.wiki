@@ -9,6 +9,7 @@ Welcome to the MyJellyfin wiki!
 
 ```plaintext
 suzumiya y:2010 l:zh-CN
+```
 
 In this example:
 - `y:2010` filters for movies released in 2010.
