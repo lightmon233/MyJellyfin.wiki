@@ -2,8 +2,8 @@ Welcome to the MyJellyfin wiki!
 
 ### Additional Search Box Usage
 
-- Add `:y=<year>` after the name to filter movies by release year.
-- Add `:l=<language>` after the name to specify the language of the movie description to download.
+- Add `y:<year>` after the name to filter movies by release year.
+- Add `l:<language>` after the name to specify the language of the movie description to download.
 
 #### Example
 
